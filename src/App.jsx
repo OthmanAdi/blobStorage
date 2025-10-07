@@ -71,7 +71,7 @@ function App() {
                 <button
                     disabled={true}
                 >
-                    {false ? '⏳ Uploading...' : '📤 Upload to Azure'}
+                    {false ? '⏳ Uploading...' : 'Upload to Azure'}
                 </button>
             </div>
             {true && (<div style={{marginTop: '20px', fontSize: '18px'}}>
